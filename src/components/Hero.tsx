@@ -1,6 +1,6 @@
 export function Hero() {
   return (
-    <header className="relative z-10 max-w-7xl mx-auto px-6 py-20 min-h-[calc(100vh-100px)] flex items-center">
+    <header className="relative z-10 max-w-7xl mx-auto px-6 pt-24 pb-30 min-h-screen flex items-center">
       <div className="grid lg:grid-cols-2 gap-12 items-center w-full">
         <div>
           <h1 className="text-6xl md:text-7xl font-display italic font-light mb-8 leading-tight text-heading-white">
