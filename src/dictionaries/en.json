@@ -4,13 +4,13 @@
   },
   "hero": {
     "title_part1": "The Dev Partner",
-    "title_part2": "Creators",
+    "title_part2": "Businesses",
     "title_part3": "Trust",
-    "description": "We partner with creators and founders to ideate, build, and scale products. From brainstorming to millions in revenue, we're your technical co-founder.",
+    "description": "We partner with startups and enterprises to ideate, build, and scale software solutions. From MVP to enterprise deployment, we're your dedicated technical team.",
     "cta": "Contact Us",
     "testimonial": "\"I sent three voice-notes and a rough mockup in their Telegram group, and that was the extent of our 'meetings.' Fourteen days later my SaaS was live and onboarding users.\"",
     "testimonial_author": "Matt Par",
-    "testimonial_role": "Creator with 800k subscribers"
+    "testimonial_role": "SaaS Founder"
   },
   "projects": {
     "label": "From the Lab",
@@ -72,9 +72,14 @@
         "description": "Admin panels, automation, workflows"
       },
       {
-        "icon": "extension",
-        "title": "Browser Extensions",
-        "description": "Chrome, Firefox, Safari"
+        "icon": "cloud",
+        "title": "Enterprise Architecture",
+        "description": "Scalable systems, microservices, cloud infrastructure"
+      },
+      {
+        "icon": "integration_instructions",
+        "title": "API & Integrations",
+        "description": "Third-party integrations, REST/GraphQL APIs"
       },
       {
         "icon": "update",
@@ -84,7 +89,7 @@
     ]
   },
   "about": {
-    "title": "Why founders choose Kormind",
+    "title": "Why companies choose Kormind",
     "items": [
        {
         "icon": "forum",
@@ -97,9 +102,9 @@
         "description": "Monthly retainer with transparent pricing. No hourly rates, no surprise costs."
        },
        {
-        "icon": "groups",
-        "title": "Your dev team",
-        "description": "Senior engineers, designers, and specialists dedicated to your success."
+        "icon": "verified_user",
+        "title": "Enterprise-grade quality",
+        "description": "Security-first development with scalable architecture for growing businesses."
        }
     ],
     "guarantee_label": "Plus everything you'd expect:",
@@ -146,6 +151,14 @@
       {
         "question": "How does the retainer work?",
         "answer": "It's a flat monthly fee that covers design, development, and project management. You can cancel or pause anytime with a 30-day notice."
+      },
+      {
+        "question": "Do you work with enterprise clients?",
+        "answer": "Yes, we work with both startups and established enterprises. We sign NDAs, work under enterprise contracts, and can integrate with existing systems and workflows."
+      },
+      {
+        "question": "What about security and scalability?",
+        "answer": "We follow industry best practices for security and build scalable architectures from day one. Our systems are designed to handle growth from MVP to millions of users."
       }
     ]
   },

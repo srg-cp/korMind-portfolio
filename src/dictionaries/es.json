@@ -4,13 +4,13 @@
   },
   "hero": {
     "title_part1": "El Socio Técnico",
-    "title_part2": "Creadores",
+    "title_part2": "Empresas",
     "title_part3": "Confían",
-    "description": "Nos asociamos con creadores y fundadores para idear, construir y escalar productos. Desde la lluvia de ideas hasta millones en ingresos, somos tu cofundador técnico.",
+    "description": "Nos asociamos con startups y empresas para idear, construir y escalar soluciones de software. Desde MVP hasta implementación empresarial, somos tu equipo técnico dedicado.",
     "cta": "Contáctanos",
     "testimonial": "\"Envié tres notas de voz y un boceto rápido en su grupo de Telegram, y eso fue todo para nuestras 'reuniones'. Catorce días después mi SaaS estaba en vivo y registrando usuarios.\"",
     "testimonial_author": "Matt Par",
-    "testimonial_role": "Creador con 800k suscriptores"
+    "testimonial_role": "Fundador de SaaS"
   },
   "projects": {
     "label": "Desde el Laboratorio",
@@ -72,9 +72,14 @@
         "description": "Paneles de administración, automatización, flujos de trabajo"
       },
       {
-        "icon": "extension",
-        "title": "Extensiones de Navegador",
-        "description": "Chrome, Firefox, Safari"
+        "icon": "cloud",
+        "title": "Arquitectura Empresarial",
+        "description": "Sistemas escalables, microservicios, infraestructura en la nube"
+      },
+      {
+        "icon": "integration_instructions",
+        "title": "APIs e Integraciones",
+        "description": "Integraciones con terceros, APIs REST/GraphQL"
       },
       {
         "icon": "update",
@@ -84,7 +89,7 @@
     ]
   },
   "about": {
-    "title": "Por qué los fundadores eligen Kormind",
+    "title": "Por qué las empresas eligen Kormind",
     "items": [
        {
         "icon": "forum",
@@ -97,9 +102,9 @@
         "description": "Retenedor mensual con precios transparentes. Sin tarifas por hora, sin costos sorpresa."
        },
        {
-        "icon": "groups",
-        "title": "Tu equipo de desarrollo",
-        "description": "Ingenieros senior, diseñadores y especialistas dedicados a tu éxito."
+        "icon": "verified_user",
+        "title": "Calidad empresarial",
+        "description": "Desarrollo con enfoque en seguridad y arquitectura escalable para empresas en crecimiento."
        }
     ],
     "guarantee_label": "Además todo lo que esperarías:",
@@ -146,6 +151,14 @@
       {
         "question": "¿Cómo funciona el retenedor?",
         "answer": "Es una tarifa mensual fija que cubre diseño, desarrollo y gestión de proyectos. Puedes cancelar o pausar en cualquier momento con un aviso de 30 días."
+      },
+      {
+        "question": "¿Trabajan con clientes empresariales?",
+        "answer": "Sí, trabajamos tanto con startups como con empresas establecidas. Firmamos NDAs, trabajamos bajo contratos empresariales y podemos integrarnos con sistemas y flujos de trabajo existentes."
+      },
+      {
+        "question": "¿Qué hay de la seguridad y escalabilidad?",
+        "answer": "Seguimos las mejores prácticas de la industria para seguridad y construimos arquitecturas escalables desde el día uno. Nuestros sistemas están diseñados para manejar el crecimiento desde MVP hasta millones de usuarios."
       }
     ]
   },
