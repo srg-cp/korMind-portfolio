@@ -3,18 +3,21 @@ export function Hero({ hero }: { hero: any }) {
     <header className="relative z-10 max-w-7xl mx-auto px-6 pt-24 pb-30 min-h-screen flex items-center">
       <div className="grid lg:grid-cols-2 gap-12 items-center w-full">
         <div>
-          <h1 className="text-6xl md:text-7xl font-display italic font-light mb-8 leading-tight text-heading-white">
-            {hero.title_part1} <br /> <span className="text-primary not-italic font-medium">{hero.title_part2}</span> {hero.title_part3}
+          <h1 className="text-6xl md:text-7xl font-display italic font-light mb-8 leading-tight text-heading-white animate-fade-in-up">
+            {hero.title_part1} <br /> <span className="animate-gradient not-italic font-medium">{hero.title_part2}</span> {hero.title_part3}
           </h1>
-          <p className="text-lg text-content-gray max-w-md mb-10 leading-relaxed">
+          <p className="text-lg text-content-gray max-w-md mb-10 leading-relaxed animate-fade-in-up delay-200">
             {hero.description}
           </p>
-          <a className="inline-block px-8 py-3 border border-primary text-primary hover:bg-primary hover:text-white transition-all rounded-full text-sm font-semibold" href="#contact">
-            {hero.cta}
+          <a 
+            className="cta-button inline-block px-8 py-3 border-2 border-primary text-primary hover:bg-primary hover:text-white rounded-full text-sm font-semibold animate-fade-in-up delay-300" 
+            href="#contact"
+          >
+            <span className="relative z-10">{hero.cta}</span>
           </a>
         </div>
-        <div className="flex justify-end">
-          <div className="bg-card-dark border border-border-dark p-8 rounded-2xl max-w-md relative shadow-2xl">
+        <div className="flex justify-end animate-fade-in delay-400">
+          <div className="glass-card p-8 rounded-2xl max-w-md relative">
             <p className="text-content-gray italic text-lg mb-6 leading-relaxed">
               {hero.testimonial}
             </p>
@@ -31,3 +34,4 @@ export function Hero({ hero }: { hero: any }) {
     </header>
   );
 }
+
