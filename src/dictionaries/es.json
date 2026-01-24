@@ -1,0 +1,199 @@
+{
+  "navigation": {
+    "bookCall": "Agendar Llamada"
+  },
+  "hero": {
+    "title_part1": "El Socio Técnico",
+    "title_part2": "Creadores",
+    "title_part3": "Confían",
+    "description": "Nos asociamos con creadores y fundadores para idear, construir y escalar productos. Desde la lluvia de ideas hasta millones en ingresos, somos tu cofundador técnico.",
+    "cta": "Contáctanos",
+    "testimonial": "\"Envié tres notas de voz y un boceto rápido en su grupo de Telegram, y eso fue todo para nuestras 'reuniones'. Catorce días después mi SaaS estaba en vivo y registrando usuarios.\"",
+    "testimonial_author": "Matt Par",
+    "testimonial_role": "Creador con 800k suscriptores"
+  },
+  "projects": {
+    "label": "Desde el Laboratorio",
+    "title": "Productos que hemos construido con nuestros socios",
+    "subtitle": "+ 10+ proyectos adicionales bajo NDA",
+    "visit": "Visitar",
+    "items": [
+      {
+        "title": "TubeMagic",
+        "description": "Plataforma de crecimiento y optimización de YouTube",
+        "revenue": "$1.5M+ ARR",
+        "type": "SAAS"
+      },
+      {
+        "title": "Vid.AI",
+        "description": "Plataforma de creación de video impulsada por IA",
+        "revenue": "$1M+ ARR",
+        "type": "PLATAFORMA IA"
+      },
+      {
+        "title": "Trips App",
+        "description": "Compañero de planificación de viajes con IA",
+        "tags": ["MULTIPLATAFORMA", "IOS Y ANDROID"]
+      },
+      {
+        "title": "Drobee",
+        "description": "App de consumo iOS",
+        "tags": ["APP DE CONSUMO", "IOS"]
+      },
+      {
+        "title": "Logs.so",
+        "description": "Plataforma de herramientas para desarrolladores",
+        "tags": ["HERRAMIENTAS DEV", "SAAS"]
+      }
+    ]
+  },
+  "services": {
+    "title": "Desarrollo de producto de extremo a extremo",
+    "subtitle": "Construye desde cero o replica productos existentes con tu toque único",
+    "items": [
+      {
+        "icon": "devices",
+        "title": "Aplicaciones Web",
+        "description": "Plataformas SaaS, marketplaces, paneles de control"
+      },
+      {
+        "icon": "smartphone",
+        "title": "Aplicaciones Móviles",
+        "description": "iOS, Android, React Native"
+      },
+      {
+        "icon": "auto_awesome",
+        "title": "Integración de IA",
+        "description": "GPT, Claude, modelos personalizados"
+      },
+      {
+        "icon": "settings_input_component",
+        "title": "Herramientas Internas",
+        "description": "Paneles de administración, automatización, flujos de trabajo"
+      },
+      {
+        "icon": "extension",
+        "title": "Extensiones de Navegador",
+        "description": "Chrome, Firefox, Safari"
+      },
+      {
+        "icon": "update",
+        "title": "Mantenimiento",
+        "description": "Actualizaciones, optimización, escalado"
+      }
+    ]
+  },
+  "about": {
+    "title": "Por qué los fundadores eligen Kormind",
+    "items": [
+       {
+        "icon": "forum",
+        "title": "Comunicación flexible",
+        "description": "Trabaja asincrónicamente vía Slack o agenda reuniones dos veces por semana. Tú eliges."
+       },
+       {
+        "icon": "payments",
+        "title": "Precios predecibles",
+        "description": "Retenedor mensual con precios transparentes. Sin tarifas por hora, sin costos sorpresa."
+       },
+       {
+        "icon": "groups",
+        "title": "Tu equipo de desarrollo",
+        "description": "Ingenieros senior, diseñadores y especialistas dedicados a tu éxito."
+       }
+    ],
+    "guarantee_label": "Además todo lo que esperarías:",
+    "guarantee_text": "Propiedad total del código • Revisiones ilimitadas • Garantía de 30 días"
+  },
+  "cta": {
+    "title": "Trabajemos juntos",
+    "month_retainer": "Retenedor Mensual",
+    "month_retainer_desc": "Tu equipo de producto dedicado",
+    "month_retainer_price": "$10k+",
+    "month_retainer_period": "Por mes",
+    "month_retainer_features": [
+      "Gerente de Producto Dedicado",
+      "Ingenieros senior y diseñadores",
+      "Desarrollo continuo",
+      "Soporte prioritario",
+      "Propiedad total del código"
+    ],
+    "partnership": "Asociación",
+    "partnership_desc": "Construimos, crecemos juntos",
+    "partnership_price": "% Capital",
+    "partnership_period": "Participación en ingresos",
+    "partnership_features": [
+      "Desarrollo completo del producto",
+      "Rol de cofundador técnico",
+      "Compromiso a largo plazo",
+      "Orientación estratégica",
+      "Mantenimiento y escalado continuo"
+    ],
+    "ready_text": "¿Listo para empezar? Construyamos algo increíble.",
+    "button": "Contáctanos"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cómo funciona la comunicación?",
+        "answer": "Usamos Slack para la comunicación asincrónica diaria y tenemos reuniones de sincronización semanales o quincenales para asegurar que estamos alineados en la hoja de ruta y el progreso del producto."
+      },
+      {
+        "question": "¿Cuáles son sus horarios de trabajo?",
+        "answer": "Nuestro equipo central opera en múltiples zonas horarias para brindar la máxima cobertura, típicamente dentro de los rangos GMT+5:30 y EST."
+      },
+      {
+        "question": "¿Cómo funciona el retenedor?",
+        "answer": "Es una tarifa mensual fija que cubre diseño, desarrollo y gestión de proyectos. Puedes cancelar o pausar en cualquier momento con un aviso de 30 días."
+      }
+    ]
+  },
+  "team": {
+    "title": "Conoce al equipo",
+    "members": [
+      {
+        "name": "Priyam Raj",
+        "role": "Fundador y CEO",
+        "description": "6+ años de experiencia. 2x salidas de startups. Construyendo productos de $2M+ ARR."
+      },
+      {
+        "name": "Harsh Govind",
+        "role": "Desarrollador Crack",
+        "description": "Excelencia en ingeniería full-stack. Construyendo sistemas escalables.",
+        "initials": "HG"
+      },
+      {
+        "name": "Abhijeet",
+        "role": "Gerente de Producto",
+        "description": "Impulsando la estrategia y ejecución del producto desde el concepto hasta el lanzamiento.",
+        "initials": "A"
+      },
+      {
+        "name": "Harshawardhan",
+        "role": "Diseñador Crack",
+        "description": "Creando experiencias de usuario hermosas e intuitivas.",
+        "initials": "HS"
+      },
+      {
+        "name": "Harsh Kumar",
+        "role": "Éxito del Cliente",
+        "description": "Asegurando que nuestros clientes tengan éxito con orientación técnica.",
+        "initials": "HK"
+      },
+      {
+        "name": "Muskaan",
+        "role": "Recursos Humanos",
+        "description": "Construyendo cultura y apoyando a nuestro increíble equipo.",
+        "initials": "M"
+      }
+    ],
+    "footer": "+ 5 desarrolladores más, diseñadores y especialistas a la medida de tu producto"
+  },
+  "footer": {
+    "address": "WeWork Prestige Central, Infantry Road, Bengaluru, Karnataka 560001",
+    "copyright": "© 2025 Kormind LLC, parte de",
+    "copyright_company": "Priyam Ventures Private Limited",
+    "rights": ". Todos los derechos reservados."
+  }
+}

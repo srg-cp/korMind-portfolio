@@ -1,0 +1,199 @@
+{
+  "navigation": {
+    "bookCall": "Book a Call"
+  },
+  "hero": {
+    "title_part1": "The Dev Partner",
+    "title_part2": "Creators",
+    "title_part3": "Trust",
+    "description": "We partner with creators and founders to ideate, build, and scale products. From brainstorming to millions in revenue, we're your technical co-founder.",
+    "cta": "Contact Us",
+    "testimonial": "\"I sent three voice-notes and a rough mockup in their Telegram group, and that was the extent of our 'meetings.' Fourteen days later my SaaS was live and onboarding users.\"",
+    "testimonial_author": "Matt Par",
+    "testimonial_role": "Creator with 800k subscribers"
+  },
+  "projects": {
+    "label": "From the Lab",
+    "title": "Products we've built with our partners",
+    "subtitle": "+ 10+ additional projects under NDA",
+    "visit": "Visit",
+    "items": [
+      {
+        "title": "TubeMagic",
+        "description": "YouTube growth & optimization platform",
+        "revenue": "$1.5M+ ARR",
+        "type": "SAAS"
+      },
+      {
+        "title": "Vid.AI",
+        "description": "AI-powered video creation platform",
+        "revenue": "$1M+ ARR",
+        "type": "AI PLATFORM"
+      },
+      {
+        "title": "Trips App",
+        "description": "AI travel planning companion",
+        "tags": ["CROSS-PLATFORM", "IOS & ANDROID"]
+      },
+      {
+        "title": "Drobee",
+        "description": "iOS consumer app",
+        "tags": ["CONSUMER APP", "IOS"]
+      },
+      {
+        "title": "Logs.so",
+        "description": "Developer tools platform",
+        "tags": ["DEV TOOLS", "SAAS"]
+      }
+    ]
+  },
+  "services": {
+    "title": "End-to-end product development",
+    "subtitle": "Build from scratch or replicate existing products with your unique twist",
+    "items": [
+      {
+        "icon": "devices",
+        "title": "Web Applications",
+        "description": "SaaS platforms, marketplaces, dashboards"
+      },
+      {
+        "icon": "smartphone",
+        "title": "Mobile Apps",
+        "description": "iOS, Android, React Native"
+      },
+      {
+        "icon": "auto_awesome",
+        "title": "AI Integration",
+        "description": "GPT, Claude, custom models"
+      },
+      {
+        "icon": "settings_input_component",
+        "title": "Internal Tools",
+        "description": "Admin panels, automation, workflows"
+      },
+      {
+        "icon": "extension",
+        "title": "Browser Extensions",
+        "description": "Chrome, Firefox, Safari"
+      },
+      {
+        "icon": "update",
+        "title": "Maintenance",
+        "description": "Updates, optimization, scaling"
+      }
+    ]
+  },
+  "about": {
+    "title": "Why founders choose Kormind",
+    "items": [
+       {
+        "icon": "forum",
+        "title": "Flexible communication",
+        "description": "Work async via Slack or schedule meetings twice a week. Your choice."
+       },
+       {
+        "icon": "payments",
+        "title": "Predictable pricing",
+        "description": "Monthly retainer with transparent pricing. No hourly rates, no surprise costs."
+       },
+       {
+        "icon": "groups",
+        "title": "Your dev team",
+        "description": "Senior engineers, designers, and specialists dedicated to your success."
+       }
+    ],
+    "guarantee_label": "Plus everything you'd expect:",
+    "guarantee_text": "Full code ownership • Unlimited revisions • 30-day warranty"
+  },
+  "cta": {
+    "title": "Let's work together",
+    "month_retainer": "Monthly Retainer",
+    "month_retainer_desc": "Your dedicated product team",
+    "month_retainer_price": "$10k+",
+    "month_retainer_period": "Per month",
+    "month_retainer_features": [
+      "Dedicated Product Manager",
+      "Senior engineers & designers",
+      "Continuous development",
+      "Priority support",
+      "Full code ownership"
+    ],
+    "partnership": "Partnership",
+    "partnership_desc": "We build, you grow together",
+    "partnership_price": "Equity %",
+    "partnership_period": "Revenue share",
+    "partnership_features": [
+      "Complete product development",
+      "Technical co-founder role",
+      "Long-term commitment",
+      "Strategic guidance",
+      "Ongoing maintenance & scaling"
+    ],
+    "ready_text": "Ready to get started? Let's build something amazing.",
+    "button": "Contact Us"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "How does communication work?",
+        "answer": "We use Slack for daily async communication and hold weekly or bi-weekly sync meetings to ensure we are aligned on the product roadmap and progress."
+      },
+      {
+        "question": "What are your working hours?",
+        "answer": "Our core team operates across multiple timezones to provide maximum coverage, typically within GMT+5:30 and EST ranges."
+      },
+      {
+        "question": "How does the retainer work?",
+        "answer": "It's a flat monthly fee that covers design, development, and project management. You can cancel or pause anytime with a 30-day notice."
+      }
+    ]
+  },
+  "team": {
+    "title": "Meet the team",
+    "members": [
+      {
+        "name": "Priyam Raj",
+        "role": "Founder & CEO",
+        "description": "6+ years experience. 2x startup exits. Building $2M+ ARR products."
+      },
+      {
+        "name": "Harsh Govind",
+        "role": "Cracked Developer",
+        "description": "Full-stack engineering excellence. Building scalable systems.",
+        "initials": "HG"
+      },
+      {
+        "name": "Abhijeet",
+        "role": "Product Manager",
+        "description": "Driving product strategy and execution from concept to launch.",
+        "initials": "A"
+      },
+      {
+        "name": "Harshawardhan",
+        "role": "Cracked Designer",
+        "description": "Crafting beautiful, intuitive user experiences.",
+        "initials": "HS"
+      },
+      {
+        "name": "Harsh Kumar",
+        "role": "Customer Success",
+        "description": "Ensuring our clients succeed with technical guidance.",
+        "initials": "HK"
+      },
+      {
+        "name": "Muskaan",
+        "role": "Human Resources",
+        "description": "Building culture and supporting our amazing team.",
+        "initials": "M"
+      }
+    ],
+    "footer": "+ 5 more developers, designers, and specialists tailored for your product"
+  },
+  "footer": {
+    "address": "WeWork Prestige Central, Infantry Road, Bengaluru, Karnataka 560001",
+    "copyright": "© 2025 Kormind LLC, a part of",
+    "copyright_company": "Priyam Ventures Private Limited",
+    "rights": ". All rights reserved."
+  }
+}

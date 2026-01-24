@@ -1,4 +1,4 @@
-export function Navbar() {
+export function Navbar({ navigation }: { navigation: { bookCall: string } }) {
   return (
     <nav className="absolute top-0 inset-x-0 z-50 max-w-7xl mx-auto px-6 py-8 flex items-center justify-between">
       <div className="flex items-center gap-2">
