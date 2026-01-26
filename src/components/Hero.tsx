@@ -2,10 +2,10 @@ import { AnimatedIsotipo } from './AnimatedIsotipo';
 
 export function Hero({ hero }: { hero: any }) {
   return (
-    <header className="relative z-10 max-w-7xl mx-auto px-6 pt-10 min-h-screen flex flex-col justify-center">
+    <header className="relative z-10 max-w-7xl mx-auto px-6 min-h-screen flex flex-col justify-center">
       <div className="grid lg:grid-cols-2 gap-12 items-center w-full">
         <div>
-          <div className="flex items-center gap-4 mb-24">
+          <div className="flex items-center gap-4 mb-8">
             <AnimatedIsotipo className="w-16 h-16" />
             <span className="text-5xl font-bold tracking-tighter text-heading-white">Kormind</span>
           </div>
