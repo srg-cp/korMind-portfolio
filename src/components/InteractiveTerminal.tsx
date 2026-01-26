@@ -44,7 +44,7 @@ export function InteractiveTerminal() {
 
   return (
     <div 
-      className="glass-card w-full max-w-md h-[280px] flex flex-col rounded-2xl overflow-hidden font-mono text-xs md:text-sm shadow-2xl border border-primary/20 bg-black/80 backdrop-blur-xl"
+      className="w-full max-w-md h-[280px] flex flex-col rounded-2xl overflow-hidden font-mono text-xs md:text-sm border border-white/10 bg-black/80 backdrop-blur-xl"
       onClick={() => inputRef.current?.focus()}
     >
       {/* Terminal Header */}
