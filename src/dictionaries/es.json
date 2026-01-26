@@ -20,31 +20,19 @@
     "visit": "Visitar",
     "items": [
       {
-        "title": "TubeMagic",
-        "description": "Plataforma de crecimiento y optimización de YouTube",
-        "revenue": "$1.5M+ ARR",
-        "type": "SAAS"
+        "title": "Plataforma SaaS",
+        "description": "Panel de análisis de nivel empresarial con informes en tiempo real",
+        "tags": ["SAAS", "B2B"]
       },
       {
-        "title": "Vid.AI",
-        "description": "Plataforma de creación de video impulsada por IA",
-        "revenue": "$1M+ ARR",
-        "type": "PLATAFORMA IA"
+        "title": "Aplicación Móvil",
+        "description": "App iOS y Android para consumidores con 100k+ usuarios",
+        "tags": ["MÓVIL", "MULTIPLATAFORMA"]
       },
       {
-        "title": "Trips App",
-        "description": "Compañero de planificación de viajes con IA",
-        "tags": ["MULTIPLATAFORMA", "IOS Y ANDROID"]
-      },
-      {
-        "title": "Drobee",
-        "description": "App de consumo iOS",
-        "tags": ["APP DE CONSUMO", "IOS"]
-      },
-      {
-        "title": "Logs.so",
-        "description": "Plataforma de herramientas para desarrolladores",
-        "tags": ["HERRAMIENTAS DEV", "SAAS"]
+        "title": "Solución de IA",
+        "description": "Integración de modelo de IA personalizado para generación automática de contenido",
+        "tags": ["IA", "MACHINE LEARNING"]
       }
     ]
   },
@@ -175,42 +163,25 @@
     "title": "Conoce al equipo",
     "members": [
       {
-        "name": "Priyam Raj",
-        "role": "Fundador y CEO",
-        "description": "6+ años de experiencia. 2x salidas de startups. Construyendo productos de $2M+ ARR."
+        "name": "Ingeniero Principal",
+        "role": "Arquitecto Senior",
+        "description": "10+ años construyendo sistemas escalables y aplicaciones de alto rendimiento.",
+        "initials": "IP"
       },
       {
-        "name": "Harsh Govind",
-        "role": "Desarrollador Crack",
-        "description": "Excelencia en ingeniería full-stack. Construyendo sistemas escalables.",
-        "initials": "HG"
+        "name": "Diseñador de Producto",
+        "role": "Líder UX/UI",
+        "description": "Diseñador premiado enfocado en experiencias de usuario intuitivas y hermosas.",
+        "initials": "DP"
       },
       {
-        "name": "Abhijeet",
-        "role": "Gerente de Producto",
-        "description": "Impulsando la estrategia y ejecución del producto desde el concepto hasta el lanzamiento.",
-        "initials": "A"
-      },
-      {
-        "name": "Harshawardhan",
-        "role": "Diseñador Crack",
-        "description": "Creando experiencias de usuario hermosas e intuitivas.",
-        "initials": "HS"
-      },
-      {
-        "name": "Harsh Kumar",
-        "role": "Éxito del Cliente",
-        "description": "Asegurando que nuestros clientes tengan éxito con orientación técnica.",
-        "initials": "HK"
-      },
-      {
-        "name": "Muskaan",
-        "role": "Recursos Humanos",
-        "description": "Construyendo cultura y apoyando a nuestro increíble equipo.",
-        "initials": "M"
+        "name": "Gerente de Producto",
+        "role": "Líder de Estrategia",
+        "description": "Asegurando el ajuste producto-mercado y una ejecución de entrega impecable.",
+        "initials": "GP"
       }
     ],
-    "footer": "+ 5 desarrolladores más, diseñadores y especialistas a la medida de tu producto"
+    "footer": "Respaldados por una red de expertos bajo demanda para escalar según sea necesario"
   },
   "footer": {
     "address": "44 C. Federico Barreto, Tacna, Tacna, Peru",
