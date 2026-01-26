@@ -114,7 +114,7 @@
     "title": "Trabajemos juntos",
     "project_based": "Basado en Proyecto",
     "project_based_desc": "Para proyectos menores a 3 meses",
-    "project_based_price": "Desde $10k",
+    "project_based_price": "Cotización Fija",
     "project_based_period": "50% inicial, 50% al entregar",
     "project_based_features": [
       "Desarrollo completo del producto",
@@ -125,7 +125,7 @@
     ],
     "partnership": "Asociación",
     "partnership_desc": "Construimos, crecemos juntos",
-    "partnership_price": "% Capital o Participación en ingresos",
+    "partnership_price": "Participación en Ingresos",
     "partnership_period": "Pagos basados en hitos",
     "partnership_features": [
       "Rol de cofundador técnico",

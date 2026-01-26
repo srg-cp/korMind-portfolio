@@ -114,7 +114,7 @@
     "title": "Let's work together",
     "project_based": "Project-Based",
     "project_based_desc": "For projects under 3 months",
-    "project_based_price": "Starting at $10k",
+    "project_based_price": "Fixed Quote",
     "project_based_period": "50% upfront, 50% on delivery",
     "project_based_features": [
       "Complete product development",
@@ -125,7 +125,7 @@
     ],
     "partnership": "Partnership",
     "partnership_desc": "We build, you grow together",
-    "partnership_price": "Equity % or Revenue share",
+    "partnership_price": "Revenue Share",
     "partnership_period": "Milestone-based payments",
     "partnership_features": [
       "Technical co-founder role",
