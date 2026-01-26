@@ -125,7 +125,7 @@
     ],
     "partnership": "Asociación",
     "partnership_desc": "Construimos, crecemos juntos",
-    "partnership_price": "Participación en Ingresos",
+    "partnership_price": "Part. Ingresos",
     "partnership_period": "Pagos basados en hitos",
     "partnership_features": [
       "Rol de cofundador técnico",
@@ -146,7 +146,7 @@
       },
       {
         "question": "¿Cuáles son sus horarios de trabajo?",
-        "answer": "Nuestro equipo central opera en múltiples zonas horarias para brindar la máxima cobertura, típicamente dentro de los rangos GMT+5:30 y EST."
+        "answer": "Operamos en zona horaria de Perú (PET/GMT-5), típicamente disponibles durante horario laboral 9 AM - 6 PM PET, con flexibilidad para asuntos urgentes y clientes internacionales."
       },
       {
         "question": "¿Cuáles son los términos de pago?",
