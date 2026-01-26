@@ -3,9 +3,10 @@
     "bookCall": "Agendar Llamada"
   },
   "hero": {
-    "title_part1": "El Socio Técnico",
-    "title_part2": "Empresas",
-    "title_part3": "Confían",
+    "title_part1": "Tu Socio Técnico",
+    "title_part2_prefix": "de ",
+    "title_part2": "Confianza",
+    "title_part3": "",
     "description": "Nos asociamos con startups y empresas para idear, construir y escalar soluciones de software. Desde MVP hasta implementación empresarial, somos tu equipo técnico dedicado.",
     "cta": "Contáctanos",
     "testimonial": "\"Envié tres notas de voz y un boceto rápido en su grupo de WhatsApp, y eso fue todo para nuestras 'reuniones'. Catorce días después mi SaaS estaba en vivo y registrando usuarios.\"",

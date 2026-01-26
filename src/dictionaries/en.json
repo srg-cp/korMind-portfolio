@@ -4,6 +4,7 @@
   },
   "hero": {
     "title_part1": "The Dev Partner",
+    "title_part2_prefix": "",
     "title_part2": "Businesses",
     "title_part3": "Trust",
     "description": "We partner with startups and enterprises to ideate, build, and scale software solutions. From MVP to enterprise deployment, we're your dedicated technical team.",
