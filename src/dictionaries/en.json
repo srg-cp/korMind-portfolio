@@ -20,31 +20,19 @@
     "visit": "Visit",
     "items": [
       {
-        "title": "TubeMagic",
-        "description": "YouTube growth & optimization platform",
-        "revenue": "$1.5M+ ARR",
-        "type": "SAAS"
+        "title": "SaaS Platform",
+        "description": "Enterprise-grade analytics dashboard with real-time reporting",
+        "tags": ["SAAS", "B2B"]
       },
       {
-        "title": "Vid.AI",
-        "description": "AI-powered video creation platform",
-        "revenue": "$1M+ ARR",
-        "type": "AI PLATFORM"
+        "title": "Mobile Application",
+        "description": "Consumer-facing iOS & Android app with 100k+ users",
+        "tags": ["MOBILE", "CROSS-PLATFORM"]
       },
       {
-        "title": "Trips App",
-        "description": "AI travel planning companion",
-        "tags": ["CROSS-PLATFORM", "IOS & ANDROID"]
-      },
-      {
-        "title": "Drobee",
-        "description": "iOS consumer app",
-        "tags": ["CONSUMER APP", "IOS"]
-      },
-      {
-        "title": "Logs.so",
-        "description": "Developer tools platform",
-        "tags": ["DEV TOOLS", "SAAS"]
+        "title": "AI Solution",
+        "description": "Custom AI model integration for automated content generation",
+        "tags": ["AI", "MACHINE LEARNING"]
       }
     ]
   },
@@ -175,39 +163,22 @@
     "title": "Meet the team",
     "members": [
       {
-        "name": "Priyam Raj",
-        "role": "Founder & CEO",
-        "description": "6+ years experience. 2x startup exits. Building $2M+ ARR products."
+        "name": "Lead Engineer",
+        "role": "Senior Architect",
+        "description": "10+ years building scalable systems and high-performance applications.",
+        "initials": "LE"
       },
       {
-        "name": "Harsh Govind",
-        "role": "Cracked Developer",
-        "description": "Full-stack engineering excellence. Building scalable systems.",
-        "initials": "HG"
+        "name": "Product Designer",
+        "role": "UX/UI Lead",
+        "description": "Award-winning designer focused on intuitive and beautiful user experiences.",
+        "initials": "PD"
       },
       {
-        "name": "Abhijeet",
-        "role": "Product Manager",
-        "description": "Driving product strategy and execution from concept to launch.",
-        "initials": "A"
-      },
-      {
-        "name": "Harshawardhan",
-        "role": "Cracked Designer",
-        "description": "Crafting beautiful, intuitive user experiences.",
-        "initials": "HS"
-      },
-      {
-        "name": "Harsh Kumar",
-        "role": "Customer Success",
-        "description": "Ensuring our clients succeed with technical guidance.",
-        "initials": "HK"
-      },
-      {
-        "name": "Muskaan",
-        "role": "Human Resources",
-        "description": "Building culture and supporting our amazing team.",
-        "initials": "M"
+        "name": "Product Manager",
+        "role": "Strategy Lead",
+        "description": "Ensuring product-market fit and seamless delivery execution.",
+        "initials": "PM"
       }
     ],
     "footer": "Backed by a network of on-demand experts to scale as needed"
