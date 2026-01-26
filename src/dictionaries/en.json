@@ -152,7 +152,14 @@
         "question": "What are the payment terms?",
         "answer": "We offer flexible payment structures: For fixed-scope projects, we typically use a 50/50 split (50% upfront, 50% on delivery) or milestone-based payments (30% start, 40% mid-project, 30% delivery) for larger projects."
       },
-
+      {
+        "question": "What happens if I'm not satisfied with the work?",
+        "answer": "Your satisfaction is our priority. We offer unlimited revisions during the project and a 30-day warranty after delivery. If you're not happy with the results, we'll work with you to make it right. Our goal is to deliver a product you're proud to launch."
+      },
+      {
+        "question": "How long does a typical project take?",
+        "answer": "Project timelines vary by scope: Small projects (MVPs, landing pages) typically take 2-4 weeks. Medium projects (full SaaS, mobile apps) take 1-3 months. Large projects (enterprise systems) take 3-6+ months. We'll provide a detailed timeline during our initial consultation."
+      },
       {
         "question": "Do you work with enterprise clients?",
         "answer": "Yes, we work with both startups and established enterprises. We sign NDAs, work under enterprise contracts, and can integrate with existing systems and workflows."
