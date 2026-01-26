@@ -1,4 +1,3 @@
-import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
 import { ProjectCard } from "@/components/ProjectCard";
 import { ServiceItem } from "@/components/ServiceItem";
@@ -18,7 +17,6 @@ export default async function Home(props: { params: Promise<{ lang: Locale }> })
   return (
     <>
       <div className="fixed inset-0 grid-overlay pointer-events-none z-0"></div>
-      <Navbar navigation={dict.navigation} />
       <Hero hero={dict.hero} />
       <section className="relative z-10 max-w-7xl mx-auto px-6 py-24">
         <div className="text-center mb-16">
