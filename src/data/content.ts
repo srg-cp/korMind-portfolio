@@ -108,7 +108,7 @@ export const team = [
 export const faqs = [
   {
     question: "How does communication work?",
-    answer: "We use Slack for daily async communication and hold weekly or bi-weekly sync meetings to ensure we are aligned on the product roadmap and progress."
+    answer: "We use WhatsApp for daily async communication and hold weekly or bi-weekly sync meetings via Google Meet to ensure we are aligned on the product roadmap and progress."
   },
   {
     question: "What are your working hours?",

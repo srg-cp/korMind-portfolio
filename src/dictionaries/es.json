@@ -8,14 +8,14 @@
     "title_part3": "Confían",
     "description": "Nos asociamos con startups y empresas para idear, construir y escalar soluciones de software. Desde MVP hasta implementación empresarial, somos tu equipo técnico dedicado.",
     "cta": "Contáctanos",
-    "testimonial": "\"Envié tres notas de voz y un boceto rápido en su grupo de Telegram, y eso fue todo para nuestras 'reuniones'. Catorce días después mi SaaS estaba en vivo y registrando usuarios.\"",
+    "testimonial": "\"Envié tres notas de voz y un boceto rápido en su grupo de WhatsApp, y eso fue todo para nuestras 'reuniones'. Catorce días después mi SaaS estaba en vivo y registrando usuarios.\"",
     "testimonial_author": "Matt Par",
     "testimonial_role": "Fundador de SaaS"
   },
   "projects": {
     "label": "Desde el Laboratorio",
     "title": "Productos que hemos construido con nuestros socios",
-    "subtitle": "+ 10+ proyectos adicionales bajo NDA",
+    "subtitle": "+ proyectos adicionales bajo NDA",
     "visit": "Visitar",
     "items": [
       {
@@ -94,12 +94,12 @@
        {
         "icon": "forum",
         "title": "Comunicación flexible",
-        "description": "Trabaja asincrónicamente vía Slack o agenda reuniones dos veces por semana. Tú eliges."
+        "description": "Trabaja asincrónicamente vía WhatsApp o agenda reuniones dos veces por semana. Tú eliges."
        },
        {
         "icon": "payments",
         "title": "Precios predecibles",
-        "description": "Retenedor mensual con precios transparentes. Sin tarifas por hora, sin costos sorpresa."
+        "description": "Términos de pago flexibles: división 50/50 para proyectos o pagos por hitos para alcances mayores."
        },
        {
         "icon": "verified_user",
@@ -112,27 +112,27 @@
   },
   "cta": {
     "title": "Trabajemos juntos",
-    "month_retainer": "Retenedor Mensual",
-    "month_retainer_desc": "Tu equipo de producto dedicado",
-    "month_retainer_price": "$10k+",
-    "month_retainer_period": "Por mes",
-    "month_retainer_features": [
-      "Gerente de Producto Dedicado",
-      "Ingenieros senior y diseñadores",
-      "Desarrollo continuo",
-      "Soporte prioritario",
-      "Propiedad total del código"
+    "project_based": "Basado en Proyecto",
+    "project_based_desc": "Para proyectos menores a 3 meses",
+    "project_based_price": "Desde $10k",
+    "project_based_period": "50% inicial, 50% al entregar",
+    "project_based_features": [
+      "Desarrollo completo del producto",
+      "Términos de pago flexibles",
+      "Propiedad total del código",
+      "Garantía de 30 días",
+      "Cronograma y entregables claros"
     ],
     "partnership": "Asociación",
     "partnership_desc": "Construimos, crecemos juntos",
-    "partnership_price": "% Capital",
-    "partnership_period": "Participación en ingresos",
+    "partnership_price": "% Capital o Participación en ingresos",
+    "partnership_period": "Pagos basados en hitos",
     "partnership_features": [
-      "Desarrollo completo del producto",
       "Rol de cofundador técnico",
       "Compromiso a largo plazo",
       "Orientación estratégica",
-      "Mantenimiento y escalado continuo"
+      "Mantenimiento y escalado continuo",
+      "Modelo de éxito compartido"
     ],
     "ready_text": "¿Listo para empezar? Construyamos algo increíble.",
     "button": "Contáctanos"
@@ -142,16 +142,17 @@
     "items": [
       {
         "question": "¿Cómo funciona la comunicación?",
-        "answer": "Usamos Slack para la comunicación asincrónica diaria y tenemos reuniones de sincronización semanales o quincenales para asegurar que estamos alineados en la hoja de ruta y el progreso del producto."
+        "answer": "Usamos WhatsApp para la comunicación asincrónica diaria y tenemos reuniones de sincronización semanales o quincenales vía Google Meet para asegurar que estamos alineados en la hoja de ruta y el progreso del producto."
       },
       {
         "question": "¿Cuáles son sus horarios de trabajo?",
         "answer": "Nuestro equipo central opera en múltiples zonas horarias para brindar la máxima cobertura, típicamente dentro de los rangos GMT+5:30 y EST."
       },
       {
-        "question": "¿Cómo funciona el retenedor?",
-        "answer": "Es una tarifa mensual fija que cubre diseño, desarrollo y gestión de proyectos. Puedes cancelar o pausar en cualquier momento con un aviso de 30 días."
+        "question": "¿Cuáles son los términos de pago?",
+        "answer": "Ofrecemos estructuras de pago flexibles: Para proyectos de alcance fijo, típicamente usamos una división 50/50 (50% inicial, 50% al entregar) o pagos basados en hitos (30% inicio, 40% mitad del proyecto, 30% entrega) para proyectos más grandes."
       },
+
       {
         "question": "¿Trabajan con clientes empresariales?",
         "answer": "Sí, trabajamos tanto con startups como con empresas establecidas. Firmamos NDAs, trabajamos bajo contratos empresariales y podemos integrarnos con sistemas y flujos de trabajo existentes."

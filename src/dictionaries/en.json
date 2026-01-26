@@ -8,14 +8,14 @@
     "title_part3": "Trust",
     "description": "We partner with startups and enterprises to ideate, build, and scale software solutions. From MVP to enterprise deployment, we're your dedicated technical team.",
     "cta": "Contact Us",
-    "testimonial": "\"I sent three voice-notes and a rough mockup in their Telegram group, and that was the extent of our 'meetings.' Fourteen days later my SaaS was live and onboarding users.\"",
+    "testimonial": "\"I sent three voice-notes and a rough mockup in their WhatsApp group, and that was the extent of our 'meetings.' Fourteen days later my SaaS was live and onboarding users.\"",
     "testimonial_author": "Matt Par",
     "testimonial_role": "SaaS Founder"
   },
   "projects": {
     "label": "From the Lab",
     "title": "Products we've built with our partners",
-    "subtitle": "+ 10+ additional projects under NDA",
+    "subtitle": "+ additional projects under NDA",
     "visit": "Visit",
     "items": [
       {
@@ -94,12 +94,12 @@
        {
         "icon": "forum",
         "title": "Flexible communication",
-        "description": "Work async via Slack or schedule meetings twice a week. Your choice."
+        "description": "Work async via WhatsApp or schedule meetings twice a week. Your choice."
        },
        {
         "icon": "payments",
         "title": "Predictable pricing",
-        "description": "Monthly retainer with transparent pricing. No hourly rates, no surprise costs."
+        "description": "Flexible payment terms: 50/50 split for projects or milestone-based for larger scopes."
        },
        {
         "icon": "verified_user",
@@ -112,27 +112,27 @@
   },
   "cta": {
     "title": "Let's work together",
-    "month_retainer": "Monthly Retainer",
-    "month_retainer_desc": "Your dedicated product team",
-    "month_retainer_price": "$10k+",
-    "month_retainer_period": "Per month",
-    "month_retainer_features": [
-      "Dedicated Product Manager",
-      "Senior engineers & designers",
-      "Continuous development",
-      "Priority support",
-      "Full code ownership"
+    "project_based": "Project-Based",
+    "project_based_desc": "For projects under 3 months",
+    "project_based_price": "Starting at $10k",
+    "project_based_period": "50% upfront, 50% on delivery",
+    "project_based_features": [
+      "Complete product development",
+      "Flexible payment terms",
+      "Full code ownership",
+      "30-day warranty",
+      "Clear timeline & deliverables"
     ],
     "partnership": "Partnership",
     "partnership_desc": "We build, you grow together",
-    "partnership_price": "Equity %",
-    "partnership_period": "Revenue share",
+    "partnership_price": "Equity % or Revenue share",
+    "partnership_period": "Milestone-based payments",
     "partnership_features": [
-      "Complete product development",
       "Technical co-founder role",
       "Long-term commitment",
       "Strategic guidance",
-      "Ongoing maintenance & scaling"
+      "Ongoing maintenance & scaling",
+      "Shared success model"
     ],
     "ready_text": "Ready to get started? Let's build something amazing.",
     "button": "Contact Us"
@@ -142,16 +142,17 @@
     "items": [
       {
         "question": "How does communication work?",
-        "answer": "We use Slack for daily async communication and hold weekly or bi-weekly sync meetings to ensure we are aligned on the product roadmap and progress."
+        "answer": "We use WhatsApp for daily async communication and hold weekly or bi-weekly sync meetings via Google Meet to ensure we are aligned on the product roadmap and progress."
       },
       {
         "question": "What are your working hours?",
         "answer": "Our core team operates across multiple timezones to provide maximum coverage, typically within GMT+5:30 and EST ranges."
       },
       {
-        "question": "How does the retainer work?",
-        "answer": "It's a flat monthly fee that covers design, development, and project management. You can cancel or pause anytime with a 30-day notice."
+        "question": "What are the payment terms?",
+        "answer": "We offer flexible payment structures: For fixed-scope projects, we typically use a 50/50 split (50% upfront, 50% on delivery) or milestone-based payments (30% start, 40% mid-project, 30% delivery) for larger projects."
       },
+
       {
         "question": "Do you work with enterprise clients?",
         "answer": "Yes, we work with both startups and established enterprises. We sign NDAs, work under enterprise contracts, and can integrate with existing systems and workflows."

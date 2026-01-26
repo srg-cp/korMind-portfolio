@@ -62,12 +62,12 @@ export default async function Home(props: { params: Promise<{ lang: Locale }> })
         <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           <div className="bg-card-dark border border-border-dark p-12 rounded-3xl relative overflow-hidden group shadow-xl">
             <div className="text-center">
-              <h3 className="text-2xl font-medium mb-2 text-heading-white">{dict.cta.month_retainer}</h3>
-              <p className="text-content-gray/80 text-sm mb-10">{dict.cta.month_retainer_desc}</p>
-              <div className="text-5xl font-semibold mb-2 text-primary">{dict.cta.month_retainer_price}</div>
-              <p className="text-content-gray/80 text-sm mb-12">{dict.cta.month_retainer_period}</p>
+              <h3 className="text-2xl font-medium mb-2 text-heading-white">{dict.cta.project_based}</h3>
+              <p className="text-content-gray/80 text-sm mb-10">{dict.cta.project_based_desc}</p>
+              <div className="text-5xl font-semibold mb-2 text-primary">{dict.cta.project_based_price}</div>
+              <p className="text-content-gray/80 text-sm mb-12">{dict.cta.project_based_period}</p>
               <ul className="text-left space-y-4 mb-12 max-w-[280px] mx-auto">
-                {dict.cta.month_retainer_features.map((feature: string) => (
+                {dict.cta.project_based_features.map((feature: string) => (
                   <li key={feature} className="flex items-center gap-3 text-sm text-content-gray"><span className="material-symbols-outlined text-primary text-base">check_circle</span> {feature}</li>
                 ))}
               </ul>
